@@ -4,3 +4,6 @@ anthropic
 sqlalchemy
 pydantic
 python-dotenv
+sentence-transformers
+faiss-cpu
+requests
